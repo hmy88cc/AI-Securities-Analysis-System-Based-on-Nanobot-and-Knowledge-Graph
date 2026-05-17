@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+statsmodels
+prophet
+gradio>=4.0
