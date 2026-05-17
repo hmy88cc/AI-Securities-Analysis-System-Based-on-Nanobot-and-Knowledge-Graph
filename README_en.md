@@ -354,7 +354,6 @@ User Operation → Click Button → Execute Handler → Generate Chart → Retur
 |------------|---------|---------|
 | **nanobot** | Agent Framework | Main framework |
 | **Gradio** | Web GUI Interface | >= 4.0 |
-| **Tongyi Qwen (Qwen)** | AI Large Model | qwen3-max |
 | **SQLite** | Local Data Storage | Python built-in |
 | **Neo4j** | Knowledge Graph Database | Latest |
 
