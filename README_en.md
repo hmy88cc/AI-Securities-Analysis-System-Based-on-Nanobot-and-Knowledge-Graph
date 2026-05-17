@@ -1,4 +1,4 @@
-# nanobot AI Quantitative Stock Analysis Assistant (with Knowledge Graph)
+# Nanobot AI Quantitative Stock Analysis Assistant (with Knowledge Graph)
 
 ## 1. Project Overview
 
