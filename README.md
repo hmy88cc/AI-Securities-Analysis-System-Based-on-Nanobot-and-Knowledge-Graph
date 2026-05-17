@@ -353,7 +353,7 @@ ORDER BY trade_date DESC
 |------|------|----------|
 | **nanobot** | Agent 框架 | 主框架 |
 | **Gradio** | Web GUI 界面 | >= 4.0 |
-| **通义千问 (Qwen)** | AI 大模型 | qwen3-max |
+| **Neo4j** | 知识图谱数据库 | >= 4.0 |
 | **SQLite** | 本地数据存储 | Python 内置 |
 
 ### 7.2 数据分析与可视化
