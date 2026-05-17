@@ -1,0 +1,2 @@
+# AI-Securities-Analysis-System-Based-on-Nanobot-and-Knowledge-Graph
+This intelligent quantitative analysis assistant is built on the ultra-lightweight Nanobot framework. It integrates Tushare data and Neo4j knowledge graph, providing functions such as market query, intelligent stock selection and risk control. With a professional Gradio interface, it supports stable local deployment and relational queries.
